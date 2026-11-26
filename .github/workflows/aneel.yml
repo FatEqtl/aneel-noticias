@@ -3,7 +3,7 @@ name: Notícias ANEEL
 on:
   schedule:
     - cron: '5 11-21 * * 1-5'   # de hora em hora, 8h05–18h05 de Brasília, seg–sex
-  workflow_dispatch:            # botão "Run workflow" para rodar na hora
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -13,8 +13,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Buscar as notícias
-        run: python3 buscar.py
+      - name: Baixar pelo curl
+        run: |
+          curl -sS --fail --retry 3 --retry-delay 10 --retry-all-errors -m 60 --http1.1 \
+            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36" \
+            -H "Accept: application/json" -H "Accept-Language: pt-BR,pt;q=0.9" \
+            -o bruto.json \
+            "https://www.gov.br/aneel/++api++/pt-br/assuntos/noticias/@search?portal_type=News%20Item&sort_on=effective&sort_order=descending&b_size=5&metadata_fields=effective&metadata_fields=Description"
+      - name: Montar o aneel.json
+        run: |
+          python3 - <<'PY'
+          import json, datetime
+          d = json.load(open('bruto.json', encoding='utf-8'))
+          itens = []
+          for i in d.get('items', [])[:5]:
+              try: img = i['@id'] + '/' + i['image_scales']['image'][0]['scales']['mini']['download']
+              except Exception: img = ''
+              itens.append({'titulo': i.get('title', ''), 'resumo': i.get('description') or '',
+                            'data': i.get('effective') or '', 'url': i['@id'], 'img': img})
+          agora = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3)))
+          json.dump({'atualizado': agora.strftime('%Y-%m-%d %H:%M:%S'), 'itens': itens},
+                    open('aneel.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          print(len(itens), 'notícias')
+          PY
       - name: Salvar o aneel.json
         run: |
           git config user.name "github-actions[bot]"
