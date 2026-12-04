@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-03 10:11:51",
+ "atualizado": "2026-12-04 05:29:03",
  "itens": [
+  {
+   "titulo": "Nota à imprensa - Leilão de Reserva de Capacidade para armazenamento de energia do dia 2/12",
+   "resumo": "",
+   "data": "2026-12-03T19:43:07+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12",
+   "img": ""
+  },
+  {
+   "titulo": "ANEEL recebe homenagens pelos de 30 anos de atuação",
+   "resumo": "Reconhecimentos foram prestados por instituições e entidades do setor elétrico em celebração às três décadas da Agência",
+   "data": "2026-12-03T14:58:39+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao",
+   "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-200-b0ae6d6a4aade6008ad34e2b7952c432.jpeg"
+  },
   {
    "titulo": "Leilão de Sistemas de Armazenamento negocia mais de 2,17 mil MW em baterias para reforçar o abastecimento de energia no Brasil",
    "resumo": "Certame realizado nesta quarta-feira (02) foi organizado por ANEEL, CCEE, com base em diretrizes do MME e dos estudos de planejamento da EPE",
@@ -20,20 +34,6 @@
    "resumo": "A lei complementar nº 214/2025 estabelece a possibilidade de a Administração Pública promover as adequações necessárias para restabelecer o equilíbrio econômico-financeiro dos contratos, em decorrência de alterações na carga tributária.",
    "data": "2026-12-02T13:05:01+00:00",
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-medidas-para-adequar-segmentos-do-setor-eletrico-a-reforma-tributaria",
-   "img": ""
-  },
-  {
-   "titulo": "ANEEL abre consulta pública para tratar das regras de experimentação regulatória no setor elétrico",
-   "resumo": "Proposta busca estabelecer referencial comum para os projetos e elaborar guia metodológico",
-   "data": "2026-12-02T11:43:55+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-para-tratar-das-regras-de-experimentacao-regulatoria-no-setor-eletrico",
-   "img": ""
-  },
-  {
-   "titulo": "Agência mantém multas no valor total superior a R$ 6 milhões por interrupção de energia no país em 2023",
-   "resumo": "Foram negados os recursos a 34 centrais geradoras pela ocorrência em todos os estados brasileiros e o Distrito Federal",
-   "data": "2026-12-01T19:54:37+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-mantem-multas-no-valor-total-superior-a-r-6-milhoes-por-interrupcao-de-energia-no-pais-em-2023",
    "img": ""
   }
  ]
