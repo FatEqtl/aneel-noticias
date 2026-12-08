@@ -1,6 +1,13 @@
 {
- "atualizado": "2026-12-04 23:21:16",
+ "atualizado": "2026-12-07 21:24:27",
  "itens": [
+  {
+   "titulo": "ANEEL atualiza página do Programa de PDI e amplia acesso a informações sobre inovação no setor elétrico",
+   "resumo": "Nova seção “Oportunidades PDI” reúne links para páginas de pesquisa, desenvolvimento e inovação das empresas reguladas, facilitando o acesso a projetos e oportunidades de parceria.",
+   "data": "2026-12-07T19:41:00+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-atualiza-pagina-do-programa-de-pdi-e-amplia-acesso-a-informacoes-sobre-inovacao-no-setor-eletrico",
+   "img": ""
+  },
   {
    "titulo": "Leilão de baterias realizado hoje contrata 824 MW em baterias e prevê R$ 5,51 bilhões em investimentos",
    "resumo": "Certames realizados nesta semana (2 e 4/12) contrataram quase 3 mil MW de potência, com deságio médio de 53,50% e economia estimada de R$ 45 bilhões",
@@ -28,13 +35,6 @@
    "data": "2026-12-03T14:58:39+00:00",
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao",
    "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-200-b0ae6d6a4aade6008ad34e2b7952c432.jpeg"
-  },
-  {
-   "titulo": "Leilão de Sistemas de Armazenamento negocia mais de 2,17 mil MW em baterias para reforçar o abastecimento de energia no Brasil",
-   "resumo": "Certame realizado nesta quarta-feira (02) foi organizado por ANEEL, CCEE, com base em diretrizes do MME e dos estudos de planejamento da EPE",
-   "data": "2026-12-02T23:57:33+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-sistemas-de-armazenamento-negocia-mais-de-2-17-mil-mw-em-baterias-para-reforcar-o-abastecimento-de-energia-no-brasil",
-   "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-sistemas-de-armazenamento-negocia-mais-de-2-17-mil-mw-em-baterias-para-reforcar-o-abastecimento-de-energia-no-brasil/@@images/image-200-e7bd3b1940d61110fa23df6b34d76958.jpeg"
   }
  ]
 }
