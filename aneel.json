@@ -1,6 +1,27 @@
 {
- "atualizado": "2026-12-11 01:16:20",
+ "atualizado": "2026-12-12 01:00:28",
  "itens": [
+  {
+   "titulo": "Entenda o que muda na sua conta de energia com a aprovação da Tarifa Hora Certa",
+   "resumo": "Nova modalidade estabelece preços diferentes para a energia conforme o horário de consumo. Enquadramento automático pela regra geral começará em 2028, com período de adaptação.",
+   "data": "2026-12-11T21:18:44+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa",
+   "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa/@@images/image-200-c9b978007b17383e6be01b47195f2cb8.jpeg"
+  },
+  {
+   "titulo": "Como fica a Tarifa Hora Certa para quem tem geração própria",
+   "resumo": "Benefícios previstos no Marco Legal da Geração Distribuída serão preservados. Conheça também as regras para novas estações de recarga",
+   "data": "2026-12-11T21:09:24+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/como-fica-a-tarifa-hora-certa-para-quem-tem-geracao-propria",
+   "img": ""
+  },
+  {
+   "titulo": "Termelétrica Portocém I, no Pará, recebe aval para começar geração comercial",
+   "resumo": "Unidade geradora que inicia atividades é a primeira de quatro, com 392,97 MW",
+   "data": "2026-12-11T13:00:00+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/termeletrica-portocem-i-no-para-recebe-aval-para-comecar-geracao-comercial",
+   "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/termeletrica-portocem-i-no-para-recebe-aval-para-comecar-geracao-comercial/@@images/image-200-902e6ee82ec954ff580313917cd1b4a4.jpeg"
+  },
   {
    "titulo": "ANEEL abre consulta pública sobre monitoramento do mercado de energia e fiscalização setorial",
    "resumo": "Interessados poderão enviar contribuições até 2 de fevereiro de 2027",
@@ -14,27 +35,6 @@
    "data": "2026-12-09T19:40:19+00:00",
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/energias-da-floresta-aneel-promove-sessao-de-cinema-sobre-os-desafios-do-acesso-a-energia-na-amazonia",
    "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/energias-da-floresta-aneel-promove-sessao-de-cinema-sobre-os-desafios-do-acesso-a-energia-na-amazonia/@@images/image-200-4bff1be8b029d829d7827d038b9279a4.jpeg"
-  },
-  {
-   "titulo": "ANEEL aprova reajuste tarifário anual da Energisa Rondônia",
-   "resumo": "Os novos Índices passam a vigorar a partir de 13/12",
-   "data": "2026-12-08T21:40:46+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-reajuste-tarifario-anual-da-energisa-rondonia",
-   "img": ""
-  },
-  {
-   "titulo": "ANEEL abre consulta pública para discutir novas tarifas da Light (RJ)",
-   "resumo": "A consulta vai tratar da proposta preliminar de Revisão Tarifária Periódica da distribuidora fluminense",
-   "data": "2026-12-08T21:18:28+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-para-discutir-novas-tarifas-da-light-rj",
-   "img": ""
-  },
-  {
-   "titulo": "Consulta pública debate atualização do PRODIST para incorporar cálculo de perdas técnicas da MMGD",
-   "resumo": "Contribuições poderão ser enviadas de 10 de dezembro de 2026 a 11 de fevereiro de 2027",
-   "data": "2026-12-08T21:04:34+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/consulta-publica-debate-atualizacao-do-prodist-para-incorporar-calculo-de-perdas-tecnicas-da-mmgd",
-   "img": ""
   }
  ]
 }
