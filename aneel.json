@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-16 22:44:37",
+ "atualizado": "2026-12-17 14:08:47",
  "itens": [
+  {
+   "titulo": "ANEEL aprova estudos para ampliação de UHE no Paraná",
+   "resumo": "O projeto, apresentado pela Copel Geração e Transmissão S.A., prevê um aumento de 75% na potência instalada da usina, com a instalação de duas novas unidades geradoras de 465 MW cada.",
+   "data": "2026-12-17T17:07:08+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-estudos-para-ampliacao-de-uhe-no-parana",
+   "img": ""
+  },
+  {
+   "titulo": "Agência prorroga projeto experimental do Programa Resposta da Demanda",
+   "resumo": "Prazo vai até 31 de dezembro de 2028",
+   "data": "2026-12-17T16:41:56+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-prorroga-projeto-experimental-do-programa-resposta-da-demanda",
+   "img": ""
+  },
   {
    "titulo": "Agência confirma multas no total de R$ 20 milhões a 62 usinas eólicas e solares",
    "resumo": "Usinas eólicas e solares foram penalizadas devido à falta generalizada de energia em agosto de 2023",
@@ -20,20 +34,6 @@
    "resumo": "Orçamento inclui alteração promovida pela Lei nº 15.269/2025, que impõe um limite do repasse dos gastos da CDE para os consumidores e instituiu o Encargo Complementar de Recursos ",
    "data": "2026-12-16T21:17:19+00:00",
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/orcamento-da-cde-2027-de-r-56-4-bilhoes-e-aprovado-pela-aneel",
-   "img": ""
-  },
-  {
-   "titulo": "ANEEL define PLD e tarifas de energia de otimização e de serviços ancilares para 2027",
-   "resumo": "Valores foram publicados nesta quarta-feira (16/12) no Diário Oficial da União ",
-   "data": "2026-12-16T15:59:17+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-define-pld-e-tarifas-de-energia-de-otimizacao-e-de-servicos-ancilares-para-2027",
-   "img": ""
-  },
-  {
-   "titulo": "ANEEL abre inscrições para seleção de projetos de inovação e eficiência energética para o Citeenel 2027",
-   "resumo": "Empresas participantes dos Programas de PDI e Eficiência Energética podem inscrever projetos e portfólios até 29 de dezembro de 2026.",
-   "data": "2026-12-15T19:50:59+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-inscricoes-para-selecao-de-projetos-de-inovacao-e-eficiencia-energetica-para-o-citeenel-2027",
    "img": ""
   }
  ]
