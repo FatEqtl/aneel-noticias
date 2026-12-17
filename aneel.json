@@ -1,6 +1,27 @@
 {
- "atualizado": "2026-12-16 17:12:24",
+ "atualizado": "2026-12-16 22:44:37",
  "itens": [
+  {
+   "titulo": "Agência confirma multas no total de R$ 20 milhões a 62 usinas eólicas e solares",
+   "resumo": "Usinas eólicas e solares foram penalizadas devido à falta generalizada de energia em agosto de 2023",
+   "data": "2026-12-16T21:26:47+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-confirma-multas-no-total-de-r-20-milhoes-a-62-usinas-eolicas-e-solares",
+   "img": ""
+  },
+  {
+   "titulo": "ANEEL aprova redução de 27,7% na tarifa de repasse de Itaipu para 2027",
+   "resumo": "A nova tarifa de US$ 12,76/kW.mês será aplicada a partir de 1º de janeiro de 2027",
+   "data": "2026-12-16T21:24:29+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-reducao-de-27-7-na-tarifa-de-repasse-de-itaipu-para-2027",
+   "img": ""
+  },
+  {
+   "titulo": "Orçamento da CDE 2027, de R$ 56,4 bilhões, é aprovado pela ANEEL",
+   "resumo": "Orçamento inclui alteração promovida pela Lei nº 15.269/2025, que impõe um limite do repasse dos gastos da CDE para os consumidores e instituiu o Encargo Complementar de Recursos ",
+   "data": "2026-12-16T21:17:19+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/orcamento-da-cde-2027-de-r-56-4-bilhoes-e-aprovado-pela-aneel",
+   "img": ""
+  },
   {
    "titulo": "ANEEL define PLD e tarifas de energia de otimização e de serviços ancilares para 2027",
    "resumo": "Valores foram publicados nesta quarta-feira (16/12) no Diário Oficial da União ",
@@ -13,27 +34,6 @@
    "resumo": "Empresas participantes dos Programas de PDI e Eficiência Energética podem inscrever projetos e portfólios até 29 de dezembro de 2026.",
    "data": "2026-12-15T19:50:59+00:00",
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-inscricoes-para-selecao-de-projetos-de-inovacao-e-eficiencia-energetica-para-o-citeenel-2027",
-   "img": ""
-  },
-  {
-   "titulo": "ANEEL publica editais da 3ª turma do curso de formação. Matrículas serão de 15 a 19 de dezembro",
-   "resumo": "O curso de formação terá carga horária de 140 horas e será realizado presencialmente, de segunda a sexta-feira, em Brasília/DF.",
-   "data": "2026-12-15T13:04:59+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-publica-editais-da-3a-turma-do-curso-de-formacao-matriculas-serao-de-15-a-19-de-dezembro",
-   "img": ""
-  },
-  {
-   "titulo": "Entenda o que muda na sua conta de energia com a aprovação da Tarifa Hora Certa",
-   "resumo": "Nova modalidade estabelece preços diferentes para a energia conforme o horário de consumo. Enquadramento automático pela regra geral começará em 2028, com período de adaptação.",
-   "data": "2026-12-11T21:18:44+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa",
-   "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa/@@images/image-200-c9b978007b17383e6be01b47195f2cb8.jpeg"
-  },
-  {
-   "titulo": "Como fica a Tarifa Hora Certa para quem tem geração própria",
-   "resumo": "Benefícios previstos no Marco Legal da Geração Distribuída serão preservados. Conheça também as regras para novas estações de recarga",
-   "data": "2026-12-11T21:09:24+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/como-fica-a-tarifa-hora-certa-para-quem-tem-geracao-propria",
    "img": ""
   }
  ]
