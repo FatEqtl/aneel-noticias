@@ -1,6 +1,13 @@
 {
- "atualizado": "2026-12-17 14:08:47",
+ "atualizado": "2026-12-18 13:40:09",
  "itens": [
+  {
+   "titulo": "ANEEL lança quarta edição do boletim InfoTarifa",
+   "resumo": "Efeito médio Brasil das tarifas ficou em 9,3%, impactado pelo aumento da CDE (Conta de Desenvolvimento Energético)",
+   "data": "2026-12-18T14:29:09+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-lanca-quarta-edicao-do-boletim-infotarifa",
+   "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-lanca-quarta-edicao-do-boletim-infotarifa/@@images/image-200-b7747423290b2158d9dfa5d744beb40a.jpeg"
+  },
   {
    "titulo": "ANEEL aprova estudos para ampliação de UHE no Paraná",
    "resumo": "O projeto, apresentado pela Copel Geração e Transmissão S.A., prevê um aumento de 75% na potência instalada da usina, com a instalação de duas novas unidades geradoras de 465 MW cada.",
@@ -27,13 +34,6 @@
    "resumo": "A nova tarifa de US$ 12,76/kW.mês será aplicada a partir de 1º de janeiro de 2027",
    "data": "2026-12-16T21:24:29+00:00",
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-reducao-de-27-7-na-tarifa-de-repasse-de-itaipu-para-2027",
-   "img": ""
-  },
-  {
-   "titulo": "Orçamento da CDE 2027, de R$ 56,4 bilhões, é aprovado pela ANEEL",
-   "resumo": "Orçamento inclui alteração promovida pela Lei nº 15.269/2025, que impõe um limite do repasse dos gastos da CDE para os consumidores e instituiu o Encargo Complementar de Recursos ",
-   "data": "2026-12-16T21:17:19+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/orcamento-da-cde-2027-de-r-56-4-bilhoes-e-aprovado-pela-aneel",
    "img": ""
   }
  ]
