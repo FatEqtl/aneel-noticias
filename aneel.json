@@ -1,6 +1,13 @@
 {
- "atualizado": "2026-12-22 14:53:30",
+ "atualizado": "2026-12-23 14:46:59",
  "itens": [
+  {
+   "titulo": "ANEEL informa indisponibilidade do Sistema de Protocolo Digital (SPD) na segunda-feira (28)",
+   "resumo": "A Agência realizará manutenção no sistema a partir de meio-dia.",
+   "data": "2026-12-22T20:29:10+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-informa-indisponibilidade-do-sistema-de-protocolo-digital-spd-na-segunda-feira-28",
+   "img": ""
+  },
   {
    "titulo": "ANEEL lança quarta edição do boletim InfoTarifas",
    "resumo": "Efeito médio Brasil das tarifas ficou em 9,3%, impactado pelo aumento da CDE (Conta de Desenvolvimento Energético)",
@@ -27,13 +34,6 @@
    "resumo": "Usinas eólicas e solares foram penalizadas devido à falta generalizada de energia em agosto de 2023",
    "data": "2026-12-16T21:26:47+00:00",
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-confirma-multas-no-total-de-r-20-milhoes-a-62-usinas-eolicas-e-solares",
-   "img": ""
-  },
-  {
-   "titulo": "ANEEL aprova redução de 27,7% na tarifa de repasse de Itaipu para 2027",
-   "resumo": "A nova tarifa de US$ 12,76/kW.mês será aplicada a partir de 1º de janeiro de 2027",
-   "data": "2026-12-16T21:24:29+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-reducao-de-27-7-na-tarifa-de-repasse-de-itaipu-para-2027",
    "img": ""
   }
  ]
