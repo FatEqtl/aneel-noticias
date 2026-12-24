@@ -1,6 +1,13 @@
 {
- "atualizado": "2026-12-23 14:46:59",
+ "atualizado": "2026-12-24 14:36:21",
  "itens": [
+  {
+   "titulo": "Ano novo começa com bandeira tarifária verde em janeiro",
+   "resumo": "Com condições de geração favoráveis, consumidores não terão valor adicional na conta de luz",
+   "data": "2026-12-23T23:19:16+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/ano-novo-comeca-com-bandeira-tarifaria-verde-em-janeiro",
+   "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/ano-novo-comeca-com-bandeira-tarifaria-verde-em-janeiro/@@images/image-200-7e3f16fb09bbfdc2fd60725ab8745f60.jpeg"
+  },
   {
    "titulo": "ANEEL informa indisponibilidade do Sistema de Protocolo Digital (SPD) na segunda-feira (28)",
    "resumo": "A Agência realizará manutenção no sistema a partir de meio-dia.",
@@ -27,13 +34,6 @@
    "resumo": "Prazo vai até 31 de dezembro de 2028",
    "data": "2026-12-17T16:41:56+00:00",
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-prorroga-projeto-experimental-do-programa-resposta-da-demanda",
-   "img": ""
-  },
-  {
-   "titulo": "Agência confirma multas no total de R$ 20 milhões a 62 usinas eólicas e solares",
-   "resumo": "Usinas eólicas e solares foram penalizadas devido à falta generalizada de energia em agosto de 2023",
-   "data": "2026-12-16T21:26:47+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-confirma-multas-no-total-de-r-20-milhoes-a-62-usinas-eolicas-e-solares",
    "img": ""
   }
  ]
