@@ -1,6 +1,13 @@
 {
- "atualizado": "2026-12-30 15:20:25",
+ "atualizado": "2026-12-30 21:22:45",
  "itens": [
+  {
+   "titulo": "ANEEL acompanha medidas adotadas pela Light para restabelecer a energia no Rio de Janeiro",
+   "resumo": "As interrupções do fornecimento foram verificadas em várias regiões da capital carioca em meio a forte onda de calor. ",
+   "data": "2026-12-30T19:37:08+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-acompanha-medidas-adotadas-pela-light-para-restabelecer-a-energia-no-rio-de-janeiro",
+   "img": ""
+  },
   {
    "titulo": "ANEEL comunica novo procedimento para declaração de operações em teste e comercial",
    "resumo": "A partir de agora, o Operador Nacional do Sistema Elétrico (ONS) passa a emitir as declarações para as operações em teste e comercial.",
@@ -28,13 +35,6 @@
    "data": "2026-12-18T14:29:09+00:00",
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-lanca-quarta-edicao-do-boletim-infotarifa",
    "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-lanca-quarta-edicao-do-boletim-infotarifa/@@images/image-200-b7747423290b2158d9dfa5d744beb40a.jpeg"
-  },
-  {
-   "titulo": "ANEEL aprova estudos para ampliação de UHE no Paraná",
-   "resumo": "O projeto, apresentado pela Copel Geração e Transmissão S.A., prevê um aumento de 75% na potência instalada da usina, com a instalação de duas novas unidades geradoras de 465 MW cada.",
-   "data": "2026-12-17T17:07:08+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-estudos-para-ampliacao-de-uhe-no-parana",
-   "img": ""
   }
  ]
 }
