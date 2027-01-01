@@ -1,6 +1,13 @@
 {
- "atualizado": "2026-12-31 15:31:48",
+ "atualizado": "2026-12-31 21:08:42",
  "itens": [
+  {
+   "titulo": "ANEEL realizará fiscalização presencial no Rio de Janeiro entre os dias 5 e 7 de janeiro de 2027",
+   "resumo": "O objetivo é acompanhar a situação de perto e avaliar as medidas adotadas pela Light para restabelecer a energia na região. Interrupções do fornecimento foram verificadas em vários locais da capital carioca em meio a forte onda de calor.",
+   "data": "2026-12-31T21:41:06+00:00",
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-realizara-fiscalizacao-presencial-no-rio-de-janeiro-entre-os-dias-5-e-7-de-janeiro-de-2027",
+   "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-realizara-fiscalizacao-presencial-no-rio-de-janeiro-entre-os-dias-5-e-7-de-janeiro-de-2027/@@images/image-200-400ec6a8cb0dd3349768be92100cea6b.jpeg"
+  },
   {
    "titulo": "ANEEL acompanha in loco as medidas adotadas pela Light para restabelecer a energia no Rio de Janeiro",
    "resumo": "As interrupções do fornecimento foram verificadas em várias regiões da capital carioca em meio a forte onda de calor.",
@@ -28,13 +35,6 @@
    "data": "2026-12-22T20:29:10+00:00",
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-informa-indisponibilidade-do-sistema-de-protocolo-digital-spd-na-segunda-feira-28",
    "img": ""
-  },
-  {
-   "titulo": "ANEEL lança quarta edição do boletim InfoTarifas",
-   "resumo": "Efeito médio Brasil das tarifas ficou em 9,3%, impactado pelo aumento da CDE (Conta de Desenvolvimento Energético)",
-   "data": "2026-12-18T14:29:09+00:00",
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-lanca-quarta-edicao-do-boletim-infotarifa",
-   "img": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-lanca-quarta-edicao-do-boletim-infotarifa/@@images/image-200-b7747423290b2158d9dfa5d744beb40a.jpeg"
   }
  ]
 }
